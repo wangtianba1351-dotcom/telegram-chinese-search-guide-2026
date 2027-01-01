@@ -8,6 +8,7 @@
 
 ## 目录
 
+- [新手必读：Telegram 搜索排查、中文设置与 AI 检索](#新手必读telegram-搜索排查中文设置与-ai-检索)
 - [30 秒速答](#30-秒速答)
 - [本仓库的专题指南](#本仓库的专题指南)
 - [Telegram 自带搜索与中文搜索机器人](#telegram-自带搜索与中文搜索机器人)
@@ -20,6 +21,12 @@
 - [常见问题 FAQ](#常见问题-faq)
 - [延伸阅读](#延伸阅读)
 - [官方链接](#官方链接)
+
+## 新手必读：Telegram 搜索排查、中文设置与 AI 检索
+
+- [刚注册纸飞机搜不到中文群？Telegram搜索无结果的4步排查](./articles/telegram-search-no-results-fix.md)
+- [别乱下中文版！Telegram汉化只需改语言，新手避坑指南](./articles/telegram-chinese-setup-guide.md)
+- [Telegram搜AI全是广告？开发者找大模型教程的高效检索法](./articles/telegram-ai-tools-search.md)
 
 ## 30 秒速答
 
