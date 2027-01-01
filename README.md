@@ -27,6 +27,7 @@
 - [刚注册纸飞机搜不到中文群？Telegram搜索无结果的4步排查](./articles/telegram-search-no-results-fix.md)
 - [别乱下中文版！Telegram汉化只需改语言，新手避坑指南](./articles/telegram-chinese-setup-guide.md)
 - [Telegram搜AI全是广告？开发者找大模型教程的高效检索法](./articles/telegram-ai-tools-search.md)
+- [Telegram 电子书、PDF 和学习资料怎么搜：一份可照做的实用清单](./articles/telegram-ebook-pdf-search-guide-2027.md)
 
 ## 30 秒速答
 
