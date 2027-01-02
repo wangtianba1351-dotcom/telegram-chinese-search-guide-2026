@@ -28,6 +28,7 @@
 - [别乱下中文版！Telegram汉化只需改语言，新手避坑指南](./articles/telegram-chinese-setup-guide.md)
 - [Telegram搜AI全是广告？开发者找大模型教程的高效检索法](./articles/telegram-ai-tools-search.md)
 - [Telegram 电子书、PDF 和学习资料怎么搜：一份可照做的实用清单](./articles/telegram-ebook-pdf-search-guide-2027.md)
+- [2027 Telegram 机器人搜索与真假识别指南：怎么快速找到实用 Bot](./articles/telegram-bot-search-and-verify-guide-2027.md)：按用途检索翻译、提醒、文件、AI 助手和群管机器人，并在打开前核对 `@...bot` 用户名与常见骗局。
 
 ## 30 秒速答
 
